@@ -35,7 +35,7 @@ class Solution {
                 TreeNode node = curr.getKey();
                 int index = curr.getValue() - min;
 
-                if(i==0){
+                if(i == 0){
                     first = index;
                 }
 
